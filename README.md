@@ -59,7 +59,7 @@ We were a team of four, and every part of Memora Lens depended on the others.
 | --- | --- | --- |
 | Jo Zhu | Product Lead | Idea, product direction, user flow, pitch deck, demo recording and presentation |
 | Don Yuen | Technical Lead | Wrote the spec and built the backend, phone app and glasses app |
-| Morrison | SDK & Hardware | Explored the M6 SDK and set up Developer Mode on the glasses |
+| Morrison Chang | SDK & Hardware | Explored the M6 SDK and set up Developer Mode on the glasses |
 | ET | Glasses Engineer | Glasses app development and on-device testing |
 
 I set the direction and the story; Don turned it into a working system; Morrison and ET got it running on real hardware. The live demo on stage was the four of us together.
