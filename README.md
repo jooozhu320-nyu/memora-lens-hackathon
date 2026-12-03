@@ -22,9 +22,9 @@ Wave already handled the first moment. The second one needed something you could
 Memora Lens gives smart glasses a memory for people:
 
 1. **Capture.** When you meet someone, the glasses capture the conversation.
-2. **Remember.** Your phone turns it into a private profile: who they are and what you talked about. It stays on your phone.
-3. **Recognize.** When you see that person again, the glasses recognize them.
-4. **Remind.** A quiet card tells you what you talked about last time.
+2. **Remember.** Your phone turns it into a private profile: who they are and what you talked about. The profile is stored on your phone.
+3. **Recognize.** When you see that person again, one tap is enough to recognize them.
+4. **Remind.** The glasses show a compact card: their name and what you talked about last time.
 
 So instead of "Nice to see you again," you ask, "How did the move to Brooklyn go?" They feel remembered. You skip the awkward restart. The conversation picks up right where you left off.
 
