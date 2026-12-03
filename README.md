@@ -6,7 +6,7 @@
 
 ## The story
 
-I go to a lot of networking events in New York. I always leave with new names, and a few weeks later I run into one of those people again. I know the face. I can't remember their name, or what we talked about. So we start over: "So, what do you do?" Two strangers, again.
+As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring different clubs together. I always leave with new names, and a few weeks later I run into one of those people again. I know the face. I can't remember their name, or what we talked about. So we start over: "So, what do you do?" Two strangers, again.
 
 I first noticed this while building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), my follow-up assistant for people who network. The people I talked to said the same thing: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
 
