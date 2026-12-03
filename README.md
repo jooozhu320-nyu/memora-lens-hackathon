@@ -40,16 +40,16 @@ So instead of "Nice to see you again," you ask, "How did the move to Brooklyn go
 - Mapped the end-to-end flow the team built against: capture → private profile → recognition → reminder.
 - Validated the user need and market demand for a "memory for people" product.
 
-### Telling the story
-- Created the pitch deck and led the final presentation.
-- Built the pitch around one moment everyone has lived: you recognize a face, but the conversation is gone. Then showed how the glasses bring it back, and how Memora Lens and Wave together turn one-time meetings into lasting connections.
+### Owning the story
+- Owned the narrative from start to finish: wrote the pitch, designed the deck, and presented it on stage.
+- Chose to open with one moment everyone has lived: you recognize a face, but the conversation is gone. Then showed the glasses bringing it back, and closed on the bigger picture: Memora Lens and Wave together turn one-time meetings into lasting connections.
 
-### Recording the demo
-- Recorded the demo of the product working on the MicroLumin M6 glasses, and documented the project for the submission.
+### Owning the demo
+- Planned and recorded the demo of the product working on the MicroLumin M6 glasses, and documented the project for the submission.
 
-### Saving the live pitch
-- When we hit a technical problem in the middle of the pitch, I stepped in, kept the presentation going, and walked everyone through a live demo of the product.
-- The judges gave the product strong feedback.
+### Leading under pressure
+- In the middle of the pitch, we hit a technical problem. I took over, kept the room with the story, and moved us straight into a live demo, so the judges still saw the product working.
+- The judges responded with strong feedback on the product.
 
 ## Teamwork
 
