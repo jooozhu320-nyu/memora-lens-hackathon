@@ -6,7 +6,7 @@
 
 ## The story
 
-As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring people from different backgrounds together. I have a habit of writing down the people I meet, along with a few key words and details from our conversation. It helps me remember them and keep in touch.
+As Events Lead for the NYU Alumni Club in New Jersey, I host and attend a lot of events across New York and New Jersey, and I bring people from different backgrounds together. I have a habit of writing down the people I meet, along with a few key words and details from our conversation. It helps me remember them and keep in touch.
 
 At my events, many attendees shared the same wish: when they meet someone again, they'd love to pick up right where they left off, with the name and the last conversation right at hand.
 
