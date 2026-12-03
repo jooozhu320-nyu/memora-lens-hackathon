@@ -6,9 +6,9 @@
 
 ## The story
 
-As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring different connections together. I always leave with new names, and a few weeks later I run into one of those people again. I know the face. I can't remember their name, or what we talked about. So we start over: "So, what do you do?" Two strangers, again.
+As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring different connections together. I have a habit of writing down everyone's name and what we talked about. But many attendees told me they can't keep track: a few weeks later they run into someone again, they know the face, but they can't recall the name or the conversation. So they start over: "So, what do you do?" Two strangers, again.
 
-I first noticed this while building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), my follow-up assistant for people who network. The people I talked to said the same thing: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
+I heard the same while building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), my follow-up assistant for people who network. The people I talked to all said it: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
 
 Looking closer, I saw that a connection grows or fades at two moments:
 
