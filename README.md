@@ -2,32 +2,44 @@
 
 ### Memory for tech, sincerity for friends.
 
-*Smart glasses that help you pick up a conversation right where you left off. Built at Worn: Smart Glasses Hackathon, NYC, November 20–21, 2026.*
-
-> This is my fork of [DonYuen231/MicroLumin_Hackathon](https://github.com/DonYuen231/MicroLumin_Hackathon), where the code is published as "Recall". I was the product lead and Don Yuen built the software. The product story below is mine; Don's technical write-up follows it unchanged.
-
-## The story behind it
+## How I found the problem
 
 I go to a lot of networking events in New York. I always leave with new names, and a few weeks later I run into one of those people again. I know the face. I can't remember their name, or what we talked about. So we start over: "So, what do you do?" Two strangers, again.
 
-While building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), I kept hearing the same thing from people who network: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
+I first noticed this while building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), my follow-up assistant for people who network. The people I talked to said the same thing: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
 
-That's when I saw that a connection grows or fades at two moments:
+Looking closer, I saw that a connection grows or fades at two moments:
 
-| Moment | What goes wrong | What helps |
-| --- | --- | --- |
-| **After you meet** | You mean to follow up, but you don't | **Wave** drafts a natural follow-up you send from your own iMessage |
-| **When you meet again** | You remember the face, but not the conversation | **Memora Lens** quietly reminds you what you talked about last time |
+| Moment | What goes wrong |
+| --- | --- |
+| **After you meet** | You mean to follow up, but you don't |
+| **When you meet again** | You remember the face, but not the conversation |
 
-Imagine the second moment going right. You run into someone you met a month ago, and instead of "Nice to see you again," you ask, "How did the move to Brooklyn go?" They feel remembered. You skip the awkward restart. The conversation picks up right where you left off.
+Wave already handled the first moment. The second one needed something you could use in the moment, without pulling out your phone. So I brought the idea to the Worn: Smart Glasses Hackathon (NYC, November 20–21, 2026).
+
+## How we solved it
+
+Memora Lens gives smart glasses a memory for people:
+
+1. **Capture.** When you meet someone, the glasses capture the conversation.
+2. **Remember.** Your phone turns it into a private profile: who they are and what you talked about. It stays on your phone.
+3. **Recognize.** When you see that person again, the glasses recognize them.
+4. **Remind.** A quiet card tells you what you talked about last time.
+
+So instead of "Nice to see you again," you ask, "How did the move to Brooklyn go?" They feel remembered. You skip the awkward restart. The conversation picks up right where you left off.
+
+| Moment | What helps |
+| --- | --- |
+| **After you meet** | **Wave** drafts a natural follow-up you send from your own iMessage |
+| **When you meet again** | **Memora Lens** reminds you what you talked about last time |
 
 **Wave helps you follow up. Memora Lens helps you recall. Together, they help people build connections that are long-term and consistent, instead of one-time.**
 
 ## My role: Product Lead
 
-- **Originated the idea** from what I learned building Wave, and defined the target user: people who meet many people at events and want those meetings to last.
+- **Originated the idea** from the problem I found building Wave, and defined the target user: people who meet many people at events and want those meetings to last.
 - **Set the product direction:** the glasses remember for you, so you can stay in the conversation instead of typing notes afterwards.
-- **Mapped the end-to-end flow** the team built against: capture → private profile on your phone → recognition → a gentle reminder.
+- **Mapped the end-to-end flow** the team built against: capture → private profile → recognition → reminder.
 - **Validated the user need and market demand** for a "memory for people" product.
 - **Created the pitch deck and led the final presentation**, running the live demo on the MicroLumin M6 glasses together with Don.
 
@@ -44,7 +56,7 @@ Imagine the second moment going right. You run into someone you met a month ago,
 
 # Technical write-up, by Don Yuen
 
-*Don's original README, unchanged except for heading levels. "I" below refers to Don.*
+*The code in this repo was written by Don Yuen and first published as "Recall" in [DonYuen231/MicroLumin_Hackathon](https://github.com/DonYuen231/MicroLumin_Hackathon). Below is his original README, unchanged except for heading levels; "I" refers to Don.*
 
 ## Recall: Giving Smart Glasses a Memory for People
 
