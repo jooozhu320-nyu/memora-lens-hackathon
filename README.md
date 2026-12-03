@@ -6,7 +6,7 @@
 
 ## The story
 
-As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring people from different backgrounds together. I have a habit of writing down everyone's name and what we talked about. But many attendees told me they can't keep track: a few weeks later they run into someone again, they know the face, but they can't recall the name or the conversation. So they start over: "So, what do you do?" Two strangers, again.
+As an NYU alumni event lead, I host and attend a lot of events in New York, and I bring people from different backgrounds together. I have a habit of writing down the people I meet, along with a few key words and details from our conversation. But many attendees told me they can't keep track: a few weeks later they run into someone again, they know the face, but they can't recall the name or the conversation. So they start over: "So, what do you do?" Two strangers, again.
 
 I heard the same while building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), my follow-up assistant for people who network. The people I talked to all said it: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
 
