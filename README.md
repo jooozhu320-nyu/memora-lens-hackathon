@@ -2,7 +2,9 @@
 
 ### Memory for tech, sincerity for friends.
 
-*Product Lead: Jo Zhu · Worn: Smart Glasses Hackathon, NYC, November 20–21, 2026*
+**Hardware + AI: smart glasses that help you pick up a conversation right where you left off.**
+
+*Product Lead: Jo Zhu · Built on MicroLumin M6 AR glasses · Worn: Smart Glasses Hackathon, NYC, November 20–21, 2026*
 
 ## The story
 
@@ -25,7 +27,7 @@ Wave already covered the first moment. The second one called for something you c
 
 ## The product
 
-Memora Lens gives smart glasses a memory for people:
+Memora Lens is a hardware product: an AI experience that runs across smart glasses and your phone, giving the glasses a memory for people:
 
 1. **Capture.** When you meet someone, the glasses capture the conversation.
 2. **Remember.** Your phone turns it into a private profile: who they are and what you talked about.
@@ -41,7 +43,8 @@ So you can greet them with "How did the move to Brooklyn go?" They feel remember
 ### Finding the need and setting the direction
 - Originated the idea from what I heard at my events and while building Wave, and defined the target user: people who meet many people and want those connections to last.
 - Set the product direction: the glasses remember for you, so you stay fully present in the conversation.
-- Mapped the end-to-end flow the team built against: capture → private profile → recognition → reminder.
+- Mapped the end-to-end experience across glasses and phone that the team built against: capture → private profile → recognition → reminder.
+- Designed for the hardware: a glanceable card on the glasses' display, hands-free capture, and the phone doing the heavy work, so the experience stays light and natural to wear.
 - Validated the user need and market demand for a "memory for people" product.
 
 ### Owning the story
@@ -49,7 +52,7 @@ So you can greet them with "How did the move to Brooklyn go?" They feel remember
 - Opened with a moment everyone knows: seeing a familiar face and wanting to pick up the last conversation. Then showed the glasses bringing it back, and closed on the bigger picture: Memora Lens and Wave together turn new meetings into lasting connections.
 
 ### Owning the demo
-- Planned and recorded the demo of the product running on the MicroLumin M6 glasses, and documented the project for the submission.
+- Planned and recorded the demo of the product running live on the MicroLumin M6 AR glasses, and documented the project for the submission.
 
 ### Leading on stage
 - When the tech needed a moment mid-pitch, I stepped in, kept the story going, and moved us straight into a live demo, so the judges saw the product working.
