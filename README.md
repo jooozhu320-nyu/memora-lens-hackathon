@@ -44,7 +44,7 @@ So you can greet them with "How did the move to Brooklyn go?" They feel remember
 - Originated the idea from what I heard at my events and while building Wave, and defined the target user: people who meet many people and want those connections to last.
 - Set the product direction: the glasses remember for you, so you stay fully present in the conversation.
 - Mapped the end-to-end experience across glasses and phone that the team built against: capture → private profile → recognition → reminder.
-- Designed for the hardware: a glanceable card on the glasses' display, hands-free capture, and the phone doing the heavy work, so the experience stays light and natural to wear.
+- Shaped the experience for the hardware: hands-free capture and a glanceable card on the glasses' display, so it stays natural to wear.
 - Validated the user need and market demand for a "memory for people" product.
 
 ### Owning the story
