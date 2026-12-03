@@ -6,24 +6,22 @@
 
 > This is my fork of [DonYuen231/MicroLumin_Hackathon](https://github.com/DonYuen231/MicroLumin_Hackathon), where the code is published as "Recall". I was the product lead and Don Yuen built the software. The product story below is mine; Don's technical write-up follows it unchanged.
 
-## Where the idea came from
+## The story behind it
 
-I'm building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), a follow-up assistant for people who meet a lot of people at events. While building it, I kept seeing the same pattern: people go to networking events all the time, but very few of those meetings turn into real connections.
+I go to a lot of networking events in New York. I always leave with new names, and a few weeks later I run into one of those people again. I know the face. I can't remember their name, or what we talked about. So we start over: "So, what do you do?" Two strangers, again.
 
-One reason is simple. Most meetings are one-offs. A few weeks later you can't remember their name or what you talked about, so the next time you meet, it feels like meeting for the first time. The conversation restarts at "So, what do you do?"
+While building [Wave](https://afterglow-mu-nine.vercel.app/) (formerly Afterglow), I kept hearing the same thing from people who network: meeting people is easy, but staying connected is hard. Most meetings stay one-offs. Not because people don't care, but because the connection is never picked up again.
 
-Two moments decide whether a connection grows:
+That's when I saw that a connection grows or fades at two moments:
 
 | Moment | What goes wrong | What helps |
 | --- | --- | --- |
 | **After you meet** | You mean to follow up, but you don't | **Wave** drafts a natural follow-up you send from your own iMessage |
 | **When you meet again** | You remember the face, but not the conversation | **Memora Lens** quietly reminds you what you talked about last time |
 
-Wave helps you follow up. Memora Lens helps you recall. Together they turn a one-time meeting into a relationship.
+Imagine the second moment going right. You run into someone you met a month ago, and instead of "Nice to see you again," you ask, "How did the move to Brooklyn go?" They feel remembered. You skip the awkward restart. The conversation picks up right where you left off.
 
-## What it feels like
-
-You run into someone you met a month ago. Instead of "Nice to see you again," you ask, "How did the move to Brooklyn go?" They feel remembered, and you skip the awkward restart.
+**Wave helps you follow up. Memora Lens helps you recall. Together, they help people build connections that are long-term and consistent, instead of one-time.**
 
 ## My role: Product Lead
 
